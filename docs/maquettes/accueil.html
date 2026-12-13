@@ -1,0 +1,203 @@
+<!--
+Palette de 5 couleurs VinylMood :
+1. Crème Papier (Fond principal) : #FAF6F0
+2. Sable Chaud (Cartes & encadrés) : #F2EAE0
+3. Noir Vinyle (Texte principal & contrastes) : #1E1B18
+4. Terracotta Rétro (Accent principal & boutons) : #D95D39 (texte blanc #FFFFFF ou noir #1E1B18 selon usage)
+5. Jaune Moutarde (Accent secondaire & badges) : #E8A838
+Police Google Fonts : Lora (Titres) & Inter (Corps de texte)
+-->
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VinylMood — Le disquaire intelligent qui connaît vos bacs par cœur</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAF6F0;
+            color: #1E1B18;
+        }
+
+        h1,
+        h2,
+        h3,
+        .font-serif-title {
+            font-family: 'Lora', serif;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col justify-between bg-[#FAF6F0] text-[#1E1B18]">
+    <!-- En-tête -->
+    <header class="border-b border-[#1E1B18]/10 bg-[#FAF6F0]/95 sticky top-0 z-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+            <a href="accueil.html"
+                class="flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1E1B18] rounded-lg">
+                <svg class="w-9 h-9 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true">
+                    <circle cx="32" cy="32" r="30" fill="#1E1B18" />
+                    <circle cx="32" cy="32" r="23" stroke="#FAF6F0" stroke-opacity="0.2" stroke-width="1.5" />
+                    <circle cx="32" cy="32" r="17" stroke="#FAF6F0" stroke-opacity="0.2" stroke-width="1.5" />
+                    <circle cx="32" cy="32" r="11" fill="#FAF6F0" />
+                    <path
+                        d="M32 37.5C32 37.5 26 33.6 26 29.8C26 27.9 27.5 26.5 29.3 26.5C30.4 26.5 31.4 27.1 32 28C32.6 27.1 33.6 26.5 34.7 26.5C36.5 26.5 38 27.9 38 29.8C38 33.6 32 37.5 32 37.5Z"
+                        fill="#D95D39" />
+                    <circle cx="32" cy="31.5" r="1.6" fill="#1E1B18" />
+                    <path d="M49 14L44 33L39 39" stroke="#E8A838" stroke-width="3" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <circle cx="49" cy="14" r="3.5" fill="#E8A838" />
+                </svg>
+                <span class="font-serif-title text-2xl font-bold tracking-tight text-[#1E1B18]">Vinyl<span
+                        class="text-[#B84322]">Mood</span></span>
+            </a>
+            <nav aria-label="Navigation principale" class="hidden md:flex items-center gap-6 text-sm font-medium">
+                <a href="accueil.html" class="text-[#B84322] font-semibold">Accueil</a>
+                <a href="chat.html" class="hover:text-[#B84322] transition">L'assistant</a>
+                <a href="donnees.html" class="hover:text-[#B84322] transition">Ma Collection</a>
+            </nav>
+            <div class="flex items-center gap-3">
+                <a href="chat.html"
+                    class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-[#B84322] text-white font-semibold text-sm hover:bg-[#9E371A] transition shadow-sm">
+                    Créer un compte
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-16">
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 space-y-6">
+                <span
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#E8A838]/30 text-[#1E1B18] text-xs font-semibold">
+                    Pour les passionnés de vinyles &amp; chineurs du dimanche
+                </span>
+                <h1 class="text-4xl sm:text-5xl font-bold leading-tight text-[#1E1B18]">
+                    Le disquaire intelligent qui connaît <span class="text-[#B84322]">vos bacs par cœur</span>
+                </h1>
+                <p class="text-base sm:text-lg text-[#1E1B18]/85 leading-relaxed max-w-2xl">
+                    Photographiez une pochette chez le disquaire pour vérifier si vous l'avez déjà, rangez votre
+                    collection et votre wishlist en un mot, et laissez votre assistant vous conseiller le disque idéal
+                    selon votre humeur.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="chat.html"
+                        class="px-6 py-3.5 rounded-xl bg-[#B84322] text-white font-semibold text-base hover:bg-[#9E371A] transition shadow-sm">
+                        Créer un compte gratuitement
+                    </a>
+                    <a href="donnees.html"
+                        class="px-6 py-3.5 rounded-xl bg-[#F2EAE0] text-[#1E1B18] font-semibold text-base border border-[#1E1B18]/15 hover:bg-[#E7DDD0] transition">
+                        Voir un bac d'exemple
+                    </a>
+                </div>
+            </div>
+
+            <!-- Exemple de conversation en vitrine -->
+            <div class="lg:col-span-5">
+                <div class="bg-[#F2EAE0] border border-[#1E1B18]/15 rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
+                    <div class="flex items-center justify-between border-b border-[#1E1B18]/10 pb-3">
+                        <div class="flex items-center gap-2.5">
+                            <svg class="w-9 h-9 shrink-0" viewBox="0 0 64 64" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" fill="#1E1B18" />
+                                <circle cx="32" cy="32" r="23" stroke="#FAF6F0" stroke-opacity="0.2"
+                                    stroke-width="1.5" />
+                                <circle cx="32" cy="32" r="17" stroke="#FAF6F0" stroke-opacity="0.2"
+                                    stroke-width="1.5" />
+                                <circle cx="32" cy="32" r="11" fill="#FAF6F0" />
+                                <path
+                                    d="M32 37.5C32 37.5 26 33.6 26 29.8C26 27.9 27.5 26.5 29.3 26.5C30.4 26.5 31.4 27.1 32 28C32.6 27.1 33.6 26.5 34.7 26.5C36.5 26.5 38 27.9 38 29.8C38 33.6 32 37.5 32 37.5Z"
+                                    fill="#D95D39" />
+                                <circle cx="32" cy="31.5" r="1.6" fill="#1E1B18" />
+                                <path d="M49 14L44 33L39 39" stroke="#E8A838" stroke-width="3" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <circle cx="49" cy="14" r="3.5" fill="#E8A838" />
+                            </svg>
+                            <div>
+                                <p class="font-semibold text-sm text-[#1E1B18]">Disquaire VinylMood</p>
+                                <p class="text-xs text-[#1E1B18]/75">En ligne • S'adapte à votre humeur</p>
+                            </div>
+                        </div>
+                        <span
+                            class="text-xs font-medium px-2.5 py-1 rounded-full bg-[#E8A838]/40 text-[#1E1B18]">Démo</span>
+                    </div>
+
+                    <div class="space-y-3 text-sm">
+                        <div class="bg-[#FAF6F0] border border-[#1E1B18]/10 rounded-2xl rounded-tr-sm p-3.5 ml-8">
+                            <p class="text-xs font-semibold text-[#1E1B18]/70 mb-1">Léo</p>
+                            <p>Journée horrible au boulot, j'ai besoin d'un truc doux pour souffler. Qu'est-ce que j'ai
+                                dans mes bacs ?</p>
+                        </div>
+
+                        <div class="bg-[#1E1B18] text-[#FAF6F0] rounded-2xl rounded-tl-sm p-3.5 mr-6 space-y-2">
+                            <p class="text-xs font-semibold text-[#E8A838]">Assistant Disquaire</p>
+                            <p class="leading-relaxed">Courage <strong>bébou</strong>, pose ton sac et souffle un coup.
+                                Dans ta collection, tu as <em>Kind of Blue</em> de Miles Davis et <em>Moon Safari</em>
+                                de Air. Je te mets Air de côté pour planer doucement !</p>
+                        </div>
+
+                        <div class="bg-[#FAF6F0] border border-[#1E1B18]/10 rounded-2xl rounded-tr-sm p-3.5 ml-8">
+                            <p class="text-xs font-semibold text-[#1E1B18]/70 mb-1">Léo • Photo jointe</p>
+                            <p>J'ai trouvé <em>Random Access Memories</em> en brocante ! Ajoute-le.</p>
+                        </div>
+
+                        <div class="bg-[#1E1B18] text-[#FAF6F0] rounded-2xl rounded-tl-sm p-3.5 mr-6">
+                            <p class="text-xs font-semibold text-[#E8A838] mb-1">Assistant Disquaire</p>
+                            <p class="leading-relaxed">Quelle prise <strong>ma star</strong> ! Ajouté à ta collection et
+                                retiré de ta wishlist.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trois avantages -->
+        <section aria-label="Fonctionnalités clés" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article class="bg-[#F2EAE0] border border-[#1E1B18]/10 rounded-2xl p-6 space-y-2">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-[#E8A838]/40 text-xs font-bold text-[#1E1B18]">01 •
+                    Photo &amp; Ajout</span>
+                <h2 class="text-xl font-bold text-[#1E1B18]">Une vraie mémoire de vos bacs</h2>
+                <p class="text-sm text-[#1E1B18]/85 leading-relaxed">Envoyez la photo d'une pochette ou d'un ticket :
+                    l'assistant identifie le pressage et range automatiquement le disque dans votre collection ou votre
+                    wishlist.</p>
+            </article>
+            <article class="bg-[#F2EAE0] border border-[#1E1B18]/10 rounded-2xl p-6 space-y-2">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-[#E8A838]/40 text-xs font-bold text-[#1E1B18]">02 •
+                    Personnalité</span>
+                <h2 class="text-xl font-bold text-[#1E1B18]">Un disquaire complice</h2>
+                <p class="text-sm text-[#1E1B18]/85 leading-relaxed">Il célèbre vos belles trouvailles en vous appelant
+                    « ma star » et vous réconforte avec un « bébou » bienveillant les soirs de fatigue.</p>
+            </article>
+            <article class="bg-[#F2EAE0] border border-[#1E1B18]/10 rounded-2xl p-6 space-y-2">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-[#E8A838]/40 text-xs font-bold text-[#1E1B18]">03 •
+                    Pages synchronisées</span>
+                <h2 class="text-xl font-bold text-[#1E1B18]">Vos données toujours modifiables</h2>
+                <p class="text-sm text-[#1E1B18]/85 leading-relaxed">Retrouvez chaque disque ajouté par le chat dans vos
+                    pages Collection et Wishlist, modifiables et triables à la main à tout moment.</p>
+            </article>
+        </section>
+    </main>
+
+    <!-- Pied de page légal -->
+    <footer class="border-t border-[#1E1B18]/10 bg-[#F2EAE0]/60 py-6 mt-12">
+        <div
+            class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#1E1B18]/80">
+            <p>© 2026 VinylMood — Projet web dynamique IFOSUP Wavre</p>
+            <div class="flex items-center gap-6">
+                <a href="#cookies" class="underline hover:text-[#B84322]">Cookies et confidentialité</a>
+                <a href="#mentions" class="underline hover:text-[#B84322]">Mentions légales</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
